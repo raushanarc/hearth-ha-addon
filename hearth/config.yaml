@@ -1,5 +1,5 @@
 name: "Hearth — Visual Automation Studio"
-version: "1.0.0"
+version: "1.0.1"
 slug: "hearth"
 description: "Visual automation builder, dry-run tester, Solis/EV & Vitodens anomaly radar, Tapo/Matter device cleanup inspector, and MCP server for Home Assistant."
 url: "https://github.com/raushanarc/hearth-ha-addon"
