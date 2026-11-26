@@ -1,0 +1,11 @@
+services:
+  hearth:
+    build: ./hearth
+    container_name: hearth-ha-studio
+    ports:
+      - "8124:8124"
+    env_file:
+      - ./hearth/.env
+    volumes:
+      - ./hearth/data:/app/data
+    restart: unless-stopped

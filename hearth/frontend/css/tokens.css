@@ -1,0 +1,88 @@
+/* Hearth Design System — Warm Architectural Control Deck */
+
+:root {
+  --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Daylight Warm Alabaster Palette */
+  --bg-canvas: hsl(38, 28%, 95%);
+  --bg-surface: hsl(40, 26%, 99%);
+  --bg-subtle: hsl(37, 20%, 92%);
+  --bg-inset: hsl(36, 18%, 89%);
+  --bg-code: hsl(30, 14%, 14%);
+
+  --text-primary: hsl(24, 16%, 13%);
+  --text-secondary: hsl(26, 9%, 41%);
+  --text-muted: hsl(26, 7%, 55%);
+  --text-code: hsl(38, 22%, 90%);
+
+  --border-hairline: hsl(34, 16%, 85%);
+  --border-strong: hsl(32, 14%, 74%);
+
+  /* Functional Semantic Accents (zero purple/neon) */
+  --accent-primary: hsl(22, 76%, 46%);
+  --accent-primary-hover: hsl(22, 78%, 40%);
+  --accent-primary-soft: hsl(24, 72%, 94%);
+
+  --accent-sage: hsl(154, 42%, 33%);
+  --accent-sage-soft: hsl(152, 34%, 92%);
+
+  --accent-steel: hsl(207, 50%, 39%);
+  --accent-steel-soft: hsl(206, 46%, 93%);
+
+  --accent-amber: hsl(36, 86%, 42%);
+  --accent-amber-soft: hsl(40, 78%, 92%);
+
+  --accent-danger: hsl(7, 68%, 46%);
+  --accent-danger-soft: hsl(8, 65%, 94%);
+
+  --shadow-sm: 0 1px 2px rgba(24, 18, 12, 0.05);
+  --shadow-md: 0 4px 16px rgba(24, 18, 12, 0.06), 0 1px 2px rgba(24, 18, 12, 0.04);
+  --shadow-lg: 0 16px 40px rgba(24, 18, 12, 0.14);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --sidebar-w: 248px;
+  --topbar-h: 72px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-theme="dark"] {
+  /* Warm Graphite & Espresso Charcoal (strictly zero purple/violet) */
+  --bg-canvas: hsl(26, 10%, 10%);
+  --bg-surface: hsl(26, 9%, 14%);
+  --bg-subtle: hsl(26, 8%, 18%);
+  --bg-inset: hsl(26, 9%, 12%);
+  --bg-code: hsl(24, 10%, 8%);
+
+  --text-primary: hsl(38, 22%, 92%);
+  --text-secondary: hsl(32, 9%, 68%);
+  --text-muted: hsl(30, 7%, 52%);
+  --text-code: hsl(38, 22%, 88%);
+
+  --border-hairline: hsl(28, 8%, 23%);
+  --border-strong: hsl(28, 9%, 33%);
+
+  --accent-primary: hsl(24, 80%, 54%);
+  --accent-primary-hover: hsl(24, 82%, 60%);
+  --accent-primary-soft: hsla(24, 70%, 48%, 0.16);
+
+  --accent-sage: hsl(154, 44%, 48%);
+  --accent-sage-soft: hsla(154, 44%, 44%, 0.16);
+
+  --accent-steel: hsl(205, 56%, 56%);
+  --accent-steel-soft: hsla(205, 56%, 50%, 0.16);
+
+  --accent-amber: hsl(38, 86%, 56%);
+  --accent-amber-soft: hsla(38, 86%, 52%, 0.16);
+
+  --accent-danger: hsl(7, 74%, 58%);
+  --accent-danger-soft: hsla(7, 74%, 52%, 0.16);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 6px 22px rgba(0, 0, 0, 0.34);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.52);
+}

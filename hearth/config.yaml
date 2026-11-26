@@ -1,0 +1,35 @@
+name: "Hearth — Visual Automation Studio"
+version: "1.0.0"
+slug: "hearth"
+description: "Visual automation builder, dry-run tester, Solis/EV & Vitodens anomaly radar, Tapo/Matter device cleanup inspector, and MCP server for Home Assistant."
+url: "https://github.com/raushanarc/hearth-ha-addon"
+arch:
+  - aarch64
+  - amd64
+  - armv7
+init: false
+ingress: true
+ingress_port: 8124
+ingress_stream: true
+panel_icon: "mdi:home-automation"
+panel_title: "Hearth"
+homeassistant_api: true
+hassio_api: true
+ports:
+  8124/tcp: 8124
+ports_description:
+  8124/tcp: "Direct LAN web UI & Streamable HTTP MCP endpoint (/mcp)"
+options:
+  enable_mcp: true
+  mcp_bearer_token: ""
+  llm_provider: "local"
+  llm_base_url: "https://api.openai.com/v1"
+  llm_api_key: ""
+  llm_model: "gpt-4o-mini"
+schema:
+  enable_mcp: bool
+  mcp_bearer_token: password?
+  llm_provider: list(local|openai_compatible)
+  llm_base_url: str?
+  llm_api_key: password?
+  llm_model: str?

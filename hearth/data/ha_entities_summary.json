@@ -1,0 +1,4880 @@
+[
+  {
+    "entity_id": "sensor.sun_next_dawn",
+    "name": "Next dawn",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sun_next_dusk",
+    "name": "Next dusk",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sun_next_midnight",
+    "name": "Next midnight",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sun_next_noon",
+    "name": "Next noon",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sun_next_rising",
+    "name": "Next rising",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sun_next_setting",
+    "name": "Next setting",
+    "device": "Sun",
+    "area": null
+  },
+  {
+    "entity_id": "update.home_assistant_supervisor_update",
+    "name": "Update",
+    "device": "Home Assistant Supervisor",
+    "area": null
+  },
+  {
+    "entity_id": "update.home_assistant_core_update",
+    "name": "Update",
+    "device": "Home Assistant Core",
+    "area": null
+  },
+  {
+    "entity_id": "update.home_assistant_operating_system_update",
+    "name": "Update",
+    "device": "Home Assistant Operating System",
+    "area": null
+  },
+  {
+    "entity_id": "event.backup_automatic_backup",
+    "name": "Automatic backup",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.backup_backup_manager_state",
+    "name": "Backup Manager state",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.backup_next_scheduled_automatic_backup",
+    "name": "Next scheduled automatic backup",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.backup_last_successful_automatic_backup",
+    "name": "Last successful automatic backup",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.backup_last_attempted_automatic_backup",
+    "name": "Last attempted automatic backup",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.lg_webos_tv_oled55g46ls",
+    "name": null,
+    "device": "[LG] webOS TV OLED55G46LS",
+    "area": null
+  },
+  {
+    "entity_id": "person.raushanarc",
+    "name": "raushanarc",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "todo.shopping_list",
+    "name": "Shopping list",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "tts.google_translate_en_com",
+    "name": "Google Translate en com",
+    "device": "Google Translate en com",
+    "area": null
+  },
+  {
+    "entity_id": "weather.forecast_home",
+    "name": null,
+    "device": "Home",
+    "area": null
+  },
+  {
+    "entity_id": "device_tracker.galaxy_s24_ultra",
+    "name": "Galaxy S24 Ultra",
+    "device": "Galaxy S24 Ultra",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.galaxy_s24_ultra_battery_level",
+    "name": "Galaxy S24 Ultra Battery level",
+    "device": "Galaxy S24 Ultra",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.galaxy_s24_ultra_battery_state",
+    "name": "Galaxy S24 Ultra Battery state",
+    "device": "Galaxy S24 Ultra",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.galaxy_s24_ultra_charger_type",
+    "name": "Galaxy S24 Ultra Charger type",
+    "device": "Galaxy S24 Ultra",
+    "area": null
+  },
+  {
+    "entity_id": "update.matter_server_update",
+    "name": "Update",
+    "device": "Matter Server",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.mini_dehumidifier_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "binary_sensor.mini_dehumidifier_overheated",
+    "name": "Overheated",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "number.mini_dehumidifier_turn_off_in",
+    "name": "Turn off in",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "sensor.mini_dehumidifier_signal_level",
+    "name": "Signal level",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "sensor.mini_dehumidifier_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "switch.mini_dehumidifier",
+    "name": null,
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "switch.mini_dehumidifier_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "switch.mini_dehumidifier_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "switch.mini_dehumidifier_led",
+    "name": "LED",
+    "device": "Mini Dehumidifier ",
+    "area": "Ensuite"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_3_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_3_overheated",
+    "name": "Overheated",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.smart_bulb_3",
+    "name": null,
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.smart_bulb_3_smooth_on",
+    "name": "Smooth on",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.smart_bulb_3_smooth_off",
+    "name": "Smooth off",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.smart_bulb_3_light_preset",
+    "name": "Light preset",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.smart_bulb_3_signal_level",
+    "name": "Signal level",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.smart_bulb_3_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Smart Bulb 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.tommy_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.tommy_overheated",
+    "name": "Overheated",
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "light.tommy",
+    "name": null,
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "select.tommy_light_preset",
+    "name": "Light preset",
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "sensor.tommy_signal_level",
+    "name": "Signal level",
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "switch.tommy_smooth_transitions",
+    "name": "Smooth transitions",
+    "device": "Tommy ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.k_18_cloud_connection",
+    "name": "Cloud connection",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_18_overheated",
+    "name": "Overheated",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_18",
+    "name": null,
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_18_smooth_on",
+    "name": "Smooth on",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_18_smooth_off",
+    "name": "Smooth off",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_18_light_preset",
+    "name": "Light preset",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_18_signal_level",
+    "name": "Signal level",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_18_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "C 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.e3_vitodens_050_bhc_0822_normal_temperature",
+    "name": "Normal temperature",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.e3_vitodens_050_bhc_0822_frost_protection",
+    "name": "Frost protection",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.e3_vitodens_050_bhc_0822_burner",
+    "name": "Burner",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "climate.e3_vitodens_050_bhc_0822_heating",
+    "name": "Heating",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "water_heater.e3_vitodens_050_bhc_0822_domestic_hot_water",
+    "name": "Domestic hot water",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_boiler_supply_temperature",
+    "name": "Boiler supply temperature",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_heating_gas_consumption_today",
+    "name": "Heating gas consumption today",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_heating_gas_consumption_this_year",
+    "name": "Heating gas consumption this year",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_dhw_gas_consumption_today",
+    "name": "DHW gas consumption today",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_heating_electricity_consumption_today",
+    "name": "Heating electricity consumption today",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_dhw_electricity_consumption_today",
+    "name": "DHW electricity consumption today",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_supply_temperature",
+    "name": "Supply temperature",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_burner_starts",
+    "name": "Burner starts",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_burner_hours",
+    "name": "Burner hours",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_burner_modulation",
+    "name": "Burner modulation",
+    "device": "E3 Vitodens 050 0822",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.studio_light_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.studio_light_overheated",
+    "name": "Overheated",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "number.studio_light_turn_off_in",
+    "name": "Turn off in",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.studio_light_signal_level",
+    "name": "Signal level",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.studio_light_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.studio_light",
+    "name": null,
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.studio_light_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.studio_light_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.studio_light_led",
+    "name": "LED",
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.k_14_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_14_overheated",
+    "name": "Overheated",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_14",
+    "name": null,
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_14_smooth_on",
+    "name": "Smooth on",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_14_smooth_off",
+    "name": "Smooth off",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_14_light_preset",
+    "name": "Light preset",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_14_signal_level",
+    "name": "Signal level",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_14_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_20_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_20_overheated",
+    "name": "Overheated",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_20",
+    "name": null,
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_20_smooth_on",
+    "name": "Smooth on",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_20_smooth_off",
+    "name": "Smooth off",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_20_light_preset",
+    "name": "Light preset",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_20_signal_level",
+    "name": "Signal level",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_20_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "button.door_pan_right",
+    "name": "Pan right",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "button.door_pan_left",
+    "name": "Pan left",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "button.door_tilt_up",
+    "name": "Tilt up",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "button.door_tilt_down",
+    "name": "Tilt down",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "camera.door_live_view",
+    "name": "Live view",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.door_pan_degrees",
+    "name": "Pan degrees",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.door_tilt_degrees",
+    "name": "Tilt degrees",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "sensor.door_signal_level",
+    "name": "Signal level",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.door",
+    "name": null,
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.door_led",
+    "name": "LED",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.door_motion_detection",
+    "name": "Motion detection",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.door_person_detection",
+    "name": "Person detection",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.door_tamper_detection",
+    "name": "Tamper detection",
+    "device": "Door",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.k_17_cloud_connection",
+    "name": "Cloud connection",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_17_overheated",
+    "name": "Overheated",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_17",
+    "name": null,
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_17_smooth_on",
+    "name": "Smooth on",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_17_smooth_off",
+    "name": "Smooth off",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_17_light_preset",
+    "name": "Light preset",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_17_signal_level",
+    "name": "Signal level",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_17_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.dehumidifier_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.dehumidifier_overheated",
+    "name": "Overheated",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "number.dehumidifier_turn_off_in",
+    "name": "Turn off in",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "sensor.dehumidifier_signal_level",
+    "name": "Signal level",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "sensor.dehumidifier_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "switch.dehumidifier",
+    "name": null,
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "switch.dehumidifier_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "switch.dehumidifier_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "switch.dehumidifier_led",
+    "name": "LED",
+    "device": "Dehumidifier ",
+    "area": "Master Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_2_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_2_overheated",
+    "name": "Overheated",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "light.smart_bulb_2",
+    "name": null,
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.smart_bulb_2_smooth_on",
+    "name": "Smooth on",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.smart_bulb_2_smooth_off",
+    "name": "Smooth off",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "select.smart_bulb_2_light_preset",
+    "name": "Light preset",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "sensor.smart_bulb_2_signal_level",
+    "name": "Signal level",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.smart_bulb_2_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Smart Bulb 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.k_5_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_5_overheated",
+    "name": "Overheated",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_5",
+    "name": null,
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_5_smooth_on",
+    "name": "Smooth on",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_5_smooth_off",
+    "name": "Smooth off",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_5_light_preset",
+    "name": "Light preset",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_5_signal_level",
+    "name": "Signal level",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_5_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 5",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.driveway_1_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.driveway_1_overheated",
+    "name": "Overheated",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "light.driveway_1",
+    "name": null,
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.driveway_1_smooth_on",
+    "name": "Smooth on",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.driveway_1_smooth_off",
+    "name": "Smooth off",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "select.driveway_1_light_preset",
+    "name": "Light preset",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "sensor.driveway_1_signal_level",
+    "name": "Signal level",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.driveway_1_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Driveway 1",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.driveway_2_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.driveway_2_overheated",
+    "name": "Overheated",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "light.driveway_2",
+    "name": null,
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.driveway_2_smooth_on",
+    "name": "Smooth on",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "number.driveway_2_smooth_off",
+    "name": "Smooth off",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "select.driveway_2_light_preset",
+    "name": "Light preset",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "sensor.driveway_2_signal_level",
+    "name": "Signal level",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "switch.driveway_2_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Driveway 2",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.k_21_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_21_overheated",
+    "name": "Overheated",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_21",
+    "name": null,
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_21_smooth_on",
+    "name": "Smooth on",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_21_smooth_off",
+    "name": "Smooth off",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_21_light_preset",
+    "name": "Light preset",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_21_signal_level",
+    "name": "Signal level",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_21_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 10",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_8_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_8_overheated",
+    "name": "Overheated",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_8",
+    "name": null,
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_8_smooth_on",
+    "name": "Smooth on",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_8_smooth_off",
+    "name": "Smooth off",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_8_light_preset",
+    "name": "Light preset",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_8_signal_level",
+    "name": "Signal level",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_8_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 8",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_11_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_11_overheated",
+    "name": "Overheated",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_11",
+    "name": null,
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_11_smooth_on",
+    "name": "Smooth on",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_11_smooth_off",
+    "name": "Smooth off",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_11_light_preset",
+    "name": "Light preset",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_11_signal_level",
+    "name": "Signal level",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_11_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 11",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "camera.back_live_view",
+    "name": "Live view",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.back_signal_level",
+    "name": "Signal level",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.back",
+    "name": null,
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.back_led",
+    "name": "LED",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.back_motion_detection",
+    "name": "Motion detection",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.back_person_detection",
+    "name": "Person detection",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.back_tamper_detection",
+    "name": "Tamper detection",
+    "device": "Back",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "binary_sensor.smart_hub_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "binary_sensor.smart_hub_overheated",
+    "name": "Overheated",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "binary_sensor.attic_thermostat_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "binary_sensor.corridor_thermostat_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "binary_sensor.living_room_thermostat_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "binary_sensor.kitchen_thermostat_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "button.smart_hub_pair_new_device",
+    "name": "Pair new device",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "climate.attic_thermostat",
+    "name": null,
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "climate.corridor_thermostat",
+    "name": null,
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "climate.living_room_thermostat",
+    "name": null,
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "climate.kitchen_thermostat",
+    "name": null,
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.attic_thermostat_temperature_offset",
+    "name": "Temperature offset",
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "number.corridor_thermostat_temperature_offset",
+    "name": "Temperature offset",
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "number.living_room_thermostat_temperature_offset",
+    "name": "Temperature offset",
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "number.kitchen_thermostat_temperature_offset",
+    "name": "Temperature offset",
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.smart_hub_alarm_sound",
+    "name": "Alarm sound",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "select.smart_hub_alarm_volume",
+    "name": "Alarm volume",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.smart_hub_signal_level",
+    "name": "Signal level",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.smart_hub_alarm_source",
+    "name": "Alarm source",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.attic_thermostat_signal_level",
+    "name": "Signal level",
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "sensor.attic_thermostat_battery",
+    "name": "Battery",
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "sensor.corridor_thermostat_signal_level",
+    "name": "Signal level",
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.corridor_thermostat_battery",
+    "name": "Battery",
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.living_room_thermostat_signal_level",
+    "name": "Signal level",
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "sensor.living_room_thermostat_battery",
+    "name": "Battery",
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "sensor.kitchen_thermostat_signal_level",
+    "name": "Signal level",
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.kitchen_thermostat_battery",
+    "name": "Battery",
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "siren.smart_hub",
+    "name": null,
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.smart_hub_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.smart_hub_led",
+    "name": "LED",
+    "device": "Smart Hub",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.attic_thermostat_child_lock",
+    "name": "Child lock",
+    "device": "Attic Thermostat",
+    "area": "Attic"
+  },
+  {
+    "entity_id": "switch.corridor_thermostat_child_lock",
+    "name": "Child lock",
+    "device": "Corridor Thermostat",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.living_room_thermostat_child_lock",
+    "name": "Child lock",
+    "device": "Living Room Thermostat",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.kitchen_thermostat_child_lock",
+    "name": "Child lock",
+    "device": "Kitchen Thermostat",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_19_cloud_connection",
+    "name": "Cloud connection",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_19_overheated",
+    "name": "Overheated",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_19",
+    "name": null,
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_19_smooth_on",
+    "name": "Smooth on",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_19_smooth_off",
+    "name": "Smooth off",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_19_light_preset",
+    "name": "Light preset",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_19_signal_level",
+    "name": "Signal level",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_19_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "C 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_13_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_13_overheated",
+    "name": "Overheated",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_13",
+    "name": null,
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_13_smooth_on",
+    "name": "Smooth on",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_13_smooth_off",
+    "name": "Smooth off",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_13_light_preset",
+    "name": "Light preset",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_13_signal_level",
+    "name": "Signal level",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_13_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_22_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_22_overheated",
+    "name": "Overheated",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_22",
+    "name": null,
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_22_smooth_on",
+    "name": "Smooth on",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_22_smooth_off",
+    "name": "Smooth off",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_22_light_preset",
+    "name": "Light preset",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_22_signal_level",
+    "name": "Signal level",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_22_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "camera.car_live_view",
+    "name": "Live view",
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "sensor.car_signal_level",
+    "name": "Signal level",
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.car_baby_cry_detection",
+    "name": "Baby cry detection",
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.car",
+    "name": null,
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.car_led",
+    "name": "LED",
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.car_motion_detection",
+    "name": "Motion detection",
+    "device": "Car",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "button.corridor_pan_right",
+    "name": "Pan right",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.corridor_pan_left",
+    "name": "Pan left",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.corridor_tilt_up",
+    "name": "Tilt up",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.corridor_tilt_down",
+    "name": "Tilt down",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "camera.corridor_live_view",
+    "name": "Live view",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "number.corridor_pan_degrees",
+    "name": "Pan degrees",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "number.corridor_tilt_degrees",
+    "name": "Tilt degrees",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.corridor_signal_level",
+    "name": "Signal level",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor_baby_cry_detection",
+    "name": "Baby cry detection",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor",
+    "name": null,
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor_led",
+    "name": "LED",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor_motion_detection",
+    "name": "Motion detection",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor_person_detection",
+    "name": "Person detection",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.corridor_tamper_detection",
+    "name": "Tamper detection",
+    "device": "Corridor ",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "binary_sensor.k_6_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_6_overheated",
+    "name": "Overheated",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_6",
+    "name": null,
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_6_smooth_on",
+    "name": "Smooth on",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_6_smooth_off",
+    "name": "Smooth off",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_6_light_preset",
+    "name": "Light preset",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_6_signal_level",
+    "name": "Signal level",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_6_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 6",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_1_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_1_overheated",
+    "name": "Overheated",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_1",
+    "name": null,
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_1_smooth_on",
+    "name": "Smooth on",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_1_smooth_off",
+    "name": "Smooth off",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_1_light_preset",
+    "name": "Light preset",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_1_signal_level",
+    "name": "Signal level",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_1_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_7_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_7_overheated",
+    "name": "Overheated",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_7",
+    "name": null,
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_7_smooth_on",
+    "name": "Smooth on",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_7_smooth_off",
+    "name": "Smooth off",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_7_light_preset",
+    "name": "Light preset",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_7_signal_level",
+    "name": "Signal level",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_7_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 7",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "camera.kitchen_live_view",
+    "name": "Live view",
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.kitchen_signal_level",
+    "name": "Signal level",
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.kitchen_baby_cry_detection",
+    "name": "Baby cry detection",
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.kitchen",
+    "name": null,
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.kitchen_led",
+    "name": "LED",
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.kitchen_motion_detection",
+    "name": "Motion detection",
+    "device": "Kitchen ",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_3_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_3_overheated",
+    "name": "Overheated",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_3",
+    "name": null,
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_3_smooth_on",
+    "name": "Smooth on",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_3_smooth_off",
+    "name": "Smooth off",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_3_light_preset",
+    "name": "Light preset",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_3_signal_level",
+    "name": "Signal level",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_3_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 3",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_4_cloud_connection",
+    "name": "Cloud connection",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_4_overheated",
+    "name": "Overheated",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_4",
+    "name": null,
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_4_smooth_on",
+    "name": "Smooth on",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_4_smooth_off",
+    "name": "Smooth off",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_4_light_preset",
+    "name": "Light preset",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_4_signal_level",
+    "name": "Signal level",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_4_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "K 4",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_1_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_1_overheated",
+    "name": "Overheated",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "light.smart_bulb_1",
+    "name": null,
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "number.smart_bulb_1_smooth_on",
+    "name": "Smooth on",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "number.smart_bulb_1_smooth_off",
+    "name": "Smooth off",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "select.smart_bulb_1_light_preset",
+    "name": "Light preset",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "sensor.smart_bulb_1_signal_level",
+    "name": "Signal level",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.smart_bulb_1_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Smart Bulb 1",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_4_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "binary_sensor.smart_bulb_4_overheated",
+    "name": "Overheated",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "light.smart_bulb_4",
+    "name": null,
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "number.smart_bulb_4_smooth_on",
+    "name": "Smooth on",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "number.smart_bulb_4_smooth_off",
+    "name": "Smooth off",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "select.smart_bulb_4_light_preset",
+    "name": "Light preset",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "sensor.smart_bulb_4_signal_level",
+    "name": "Signal level",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "switch.smart_bulb_4_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Smart Bulb 4",
+    "area": "Living Room"
+  },
+  {
+    "entity_id": "binary_sensor.smart_hub_cloud_connection_2",
+    "name": "Cloud connection",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.smart_hub_overheated_2",
+    "name": "Overheated",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.motion_sensor_battery",
+    "name": "Battery",
+    "device": "Motion Sensor",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.motion_sensor_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Motion Sensor",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.motion_sensor_motion",
+    "name": "Motion",
+    "device": "Motion Sensor",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.smart_button_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Smart Button",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.door_sensor_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Door Sensor",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "binary_sensor.door_sensor_door",
+    "name": "Door",
+    "device": "Door Sensor",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "button.smart_hub_pair_new_device_2",
+    "name": "Pair new device",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.smart_hub_alarm_sound_2",
+    "name": "Alarm sound",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.smart_hub_alarm_volume_2",
+    "name": "Alarm volume",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.smart_hub_signal_level_2",
+    "name": "Signal level",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.smart_hub_alarm_source_2",
+    "name": "Alarm source",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.motion_sensor_signal_level",
+    "name": "Signal level",
+    "device": "Motion Sensor",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.smart_button_signal_level",
+    "name": "Signal level",
+    "device": "Smart Button",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.door_sensor_signal_level",
+    "name": "Signal level",
+    "device": "Door Sensor",
+    "area": "Porch"
+  },
+  {
+    "entity_id": "siren.smart_hub_2",
+    "name": null,
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.smart_hub_auto_update_enabled_2",
+    "name": "Auto-update enabled",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.smart_hub_led_2",
+    "name": "LED",
+    "device": "Smart Hub",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.studio_deco_light_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "binary_sensor.studio_deco_light_overloaded",
+    "name": "Overloaded",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "number.studio_deco_light_turn_off_in",
+    "name": "Turn off in",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "number.studio_deco_light_power_protection",
+    "name": "Power protection",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_signal_level",
+    "name": "Signal level",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_current_consumption",
+    "name": "Current consumption",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_voltage",
+    "name": "Voltage",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.studio_deco_light_current",
+    "name": "Current",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.studio_deco_light",
+    "name": null,
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.studio_deco_light_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.studio_deco_light_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.studio_deco_light_led",
+    "name": "LED",
+    "device": "Studio Deco Light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "binary_sensor.hut_deco_light_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "binary_sensor.hut_deco_light_overloaded",
+    "name": "Overloaded",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "number.hut_deco_light_turn_off_in",
+    "name": "Turn off in",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "number.hut_deco_light_power_protection",
+    "name": "Power protection",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_signal_level",
+    "name": "Signal level",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_current_consumption",
+    "name": "Current consumption",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_voltage",
+    "name": "Voltage",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "sensor.hut_deco_light_current",
+    "name": "Current",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.hut_deco_light",
+    "name": null,
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.hut_deco_light_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.hut_deco_light_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "switch.hut_deco_light_led",
+    "name": "LED",
+    "device": "Hut deco light",
+    "area": "Backyard"
+  },
+  {
+    "entity_id": "binary_sensor.k_15_cloud_connection",
+    "name": "Cloud connection",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_15_overheated",
+    "name": "Overheated",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_15",
+    "name": null,
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_15_smooth_on",
+    "name": "Smooth on",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_15_smooth_off",
+    "name": "Smooth off",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_15_light_preset",
+    "name": "Light preset",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_15_signal_level",
+    "name": "Signal level",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_15_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "F 9",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.pump_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Pump",
+    "area": "Hot press"
+  },
+  {
+    "entity_id": "binary_sensor.pump_overheated",
+    "name": "Overheated",
+    "device": "Pump",
+    "area": "Hot press"
+  },
+  {
+    "entity_id": "sensor.pump_signal_level",
+    "name": "Signal level",
+    "device": "Pump",
+    "area": "Hot press"
+  },
+  {
+    "entity_id": "switch.pump",
+    "name": null,
+    "device": "Pump",
+    "area": "Hot press"
+  },
+  {
+    "entity_id": "switch.pump_led",
+    "name": "LED",
+    "device": "Pump",
+    "area": "Hot press"
+  },
+  {
+    "entity_id": "binary_sensor.k_16_cloud_connection",
+    "name": "Cloud connection",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.k_16_overheated",
+    "name": "Overheated",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.k_16",
+    "name": null,
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_16_smooth_on",
+    "name": "Smooth on",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.k_16_smooth_off",
+    "name": "Smooth off",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.k_16_light_preset",
+    "name": "Light preset",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.k_16_signal_level",
+    "name": "Signal level",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.k_16_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "C 1",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.hp_deskjet_2600_series_black_ink",
+    "name": "black ink",
+    "device": "HP DeskJet 2600 series",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.hp_deskjet_2600_series_tri_color_ink",
+    "name": "tri-color ink",
+    "device": "HP DeskJet 2600 series",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.hp_deskjet_2600_series",
+    "name": null,
+    "device": "HP DeskJet 2600 series",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "light.h60a4",
+    "name": null,
+    "device": "H60A4",
+    "area": null
+  },
+  {
+    "entity_id": "light.h60a4_2",
+    "name": "Staircase",
+    "device": "H60A4",
+    "area": null
+  },
+  {
+    "entity_id": "light.h60a4_3",
+    "name": null,
+    "device": "H60A4",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tapo_camera_motion",
+    "name": "Motion",
+    "device": "Tapo_Camera",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.door_sensor_door_2",
+    "name": "Door",
+    "device": "Door Sensor",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.motion_sensor_motion_2",
+    "name": "Motion",
+    "device": "Motion Sensor",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.kitchen_motion",
+    "name": "Motion",
+    "device": "Kitchen",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.car_motion",
+    "name": "Motion",
+    "device": "Car",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tapo_camera_motion_2",
+    "name": "Motion",
+    "device": "Tapo_Camera",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tapo_camera_motion_3",
+    "name": "Motion",
+    "device": "Tapo_Camera",
+    "area": null
+  },
+  {
+    "entity_id": "event.smart_button_main",
+    "name": "main",
+    "device": "Smart Button",
+    "area": null
+  },
+  {
+    "entity_id": "light.smart_bulb_4_2",
+    "name": null,
+    "device": "Smart Bulb 4",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_3_2",
+    "name": null,
+    "device": "K 3",
+    "area": null
+  },
+  {
+    "entity_id": "light.smart_bulb_1_2",
+    "name": null,
+    "device": "Smart Bulb 1",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_4_2",
+    "name": null,
+    "device": "K 4",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_8_2",
+    "name": null,
+    "device": "K 8",
+    "area": null
+  },
+  {
+    "entity_id": "light.smart_bulb_3_2",
+    "name": null,
+    "device": "Smart Bulb 3",
+    "area": null
+  },
+  {
+    "entity_id": "light.smart_bulb_2_2",
+    "name": null,
+    "device": "Smart Bulb 2",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_11_2",
+    "name": null,
+    "device": "K 11",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_5_2",
+    "name": null,
+    "device": "K 5",
+    "area": null
+  },
+  {
+    "entity_id": "light.tapo_smart_bulb",
+    "name": null,
+    "device": "Tapo smart bulb",
+    "area": null
+  },
+  {
+    "entity_id": "light.tapo_smart_bulb_2",
+    "name": null,
+    "device": "Tapo smart bulb",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_1_2",
+    "name": null,
+    "device": "K 1",
+    "area": null
+  },
+  {
+    "entity_id": "light.tommy_2",
+    "name": null,
+    "device": "Tommy",
+    "area": null
+  },
+  {
+    "entity_id": "light.studio_light",
+    "name": null,
+    "device": "Studio Light",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_6_2",
+    "name": null,
+    "device": "K 6",
+    "area": null
+  },
+  {
+    "entity_id": "light.k_7_2",
+    "name": null,
+    "device": "K 7",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.tp_link_p110_uk_energy",
+    "name": "Energy",
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.tp_link_p110_uk_energy_difference",
+    "name": "Energy difference",
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_hub_alarm",
+    "name": "Alarm",
+    "device": "Smart Hub",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.tp_link_p110_uk_energy_2",
+    "name": "Energy",
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.tp_link_p110_uk_energy_difference_2",
+    "name": "Energy difference",
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p110_uk",
+    "name": null,
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p100_uk",
+    "name": null,
+    "device": "TP-Link P100(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p100",
+    "name": null,
+    "device": "TP-Link P100",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p100_2",
+    "name": null,
+    "device": "TP-Link P100",
+    "area": null
+  },
+  {
+    "entity_id": "switch.danny",
+    "name": null,
+    "device": "Danny",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p110_uk_2",
+    "name": null,
+    "device": "TP-Link P110(UK)",
+    "area": null
+  },
+  {
+    "entity_id": "switch.tp_link_p100_3",
+    "name": null,
+    "device": "TP-Link P100",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_dhw_electricity_consumption_today_cost",
+    "name": "sensor Cost",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "update.mosquitto_broker_update",
+    "name": "Update",
+    "device": "Mosquitto broker",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tapo_camera_motion_4",
+    "name": "Motion",
+    "device": "Tapo_Camera",
+    "area": null
+  },
+  {
+    "entity_id": "update.file_editor_update",
+    "name": "Update",
+    "device": "File editor",
+    "area": null
+  },
+  {
+    "entity_id": "climate.upstairs",
+    "name": "Upstairs",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "climate.downstairs",
+    "name": "Downstairs",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "climate.hot_water",
+    "name": "Hot Water",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "person.mqtt_user",
+    "name": "Mqtt-user",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000001_online_status",
+    "name": "Online Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000001)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000001_battery_status",
+    "name": "Battery Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000001)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000001_end_of_life",
+    "name": "End of Life",
+    "device": "Smoke Alarm(SBS501459A3F8_00000001)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000001_smoke_status",
+    "name": "Smoke Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000001)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000001_smoke_fault_status",
+    "name": "Smoke Fault Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000001)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000002_online_status",
+    "name": "Online Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000002)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000002_battery_status",
+    "name": "Battery Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000002)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000002_end_of_life",
+    "name": "End of Life",
+    "device": "Smoke Alarm(SBS501459A3F8_00000002)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000002_smoke_status",
+    "name": "Smoke Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000002)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000002_smoke_fault_status",
+    "name": "Smoke Fault Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000002)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000003_online_status",
+    "name": "Online Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000003)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000003_battery_status",
+    "name": "Battery Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000003)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000003_end_of_life",
+    "name": "End of Life",
+    "device": "Smoke Alarm(SBS501459A3F8_00000003)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000003_smoke_status",
+    "name": "Smoke Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000003)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.smoke_alarm_sbs501459a3f8_00000003_smoke_fault_status",
+    "name": "Smoke Fault Status",
+    "device": "Smoke Alarm(SBS501459A3F8_00000003)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.heat_alarm_sbs501459a3f8_00000004_online_status",
+    "name": "Online Status",
+    "device": "Heat Alarm(SBS501459A3F8_00000004)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.heat_alarm_sbs501459a3f8_00000004_battery_status",
+    "name": "Battery Status",
+    "device": "Heat Alarm(SBS501459A3F8_00000004)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.heat_alarm_sbs501459a3f8_00000004_end_of_life",
+    "name": "End of Life",
+    "device": "Heat Alarm(SBS501459A3F8_00000004)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.heat_alarm_sbs501459a3f8_00000004_heat_status",
+    "name": "Heat Status",
+    "device": "Heat Alarm(SBS501459A3F8_00000004)",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.heat_alarm_sbs501459a3f8_00000004_heat_fault_status",
+    "name": "Heat Fault Status",
+    "device": "Heat Alarm(SBS501459A3F8_00000004)",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.mi_tv_stick",
+    "name": null,
+    "device": "Mi TV Stick",
+    "area": null
+  },
+  {
+    "entity_id": "light.c_1",
+    "name": null,
+    "device": "C 1",
+    "area": null
+  },
+  {
+    "entity_id": "light.c_3",
+    "name": null,
+    "device": "C 3",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_6",
+    "name": null,
+    "device": "F 6",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_7",
+    "name": null,
+    "device": "F 7",
+    "area": null
+  },
+  {
+    "entity_id": "light.c_1_2",
+    "name": null,
+    "device": "C 1",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_9",
+    "name": null,
+    "device": "F 9",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_8",
+    "name": null,
+    "device": "F 8",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_10",
+    "name": null,
+    "device": "F 10",
+    "area": null
+  },
+  {
+    "entity_id": "light.f_1",
+    "name": null,
+    "device": "F 1",
+    "area": null
+  },
+  {
+    "entity_id": "light.c_4",
+    "name": null,
+    "device": "C 4",
+    "area": null
+  },
+  {
+    "entity_id": "device_tracker.s24_ultra",
+    "name": "SM-S928B",
+    "device": "SM-S928B",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tapo_camera_motion_6",
+    "name": "Motion",
+    "device": "Tapo_Camera",
+    "area": null
+  },
+  {
+    "entity_id": "device_tracker.ipad",
+    "name": "iPad",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.tesla_wall_connector_vehicle_connected",
+    "name": "Vehicle connected",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "binary_sensor.tesla_wall_connector_contactor_closed",
+    "name": "Contactor closed",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_status",
+    "name": "Status",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_handle_temperature",
+    "name": "Handle temperature",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_pcb_temperature",
+    "name": "PCB temperature",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_mcu_temperature",
+    "name": "MCU temperature",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_grid_voltage",
+    "name": "Grid voltage",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_grid_frequency",
+    "name": "Grid frequency",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_a_current",
+    "name": "Phase A current",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_b_current",
+    "name": "Phase B current",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_c_current",
+    "name": "Phase C current",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_a_voltage",
+    "name": "Phase A voltage",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_b_voltage",
+    "name": "Phase B voltage",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_phase_c_voltage",
+    "name": "Phase C voltage",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_total_power",
+    "name": "Total power",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_session_energy",
+    "name": "Session energy",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.tesla_wall_connector_energy",
+    "name": "Energy",
+    "device": "Tesla Wall Connector",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "sensor.energy_site_percentage_charged",
+    "name": "Percentage charged",
+    "device": "Energy Site",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.wall_connector_power",
+    "name": "Power",
+    "device": "Wall Connector",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.wall_connector_vehicle",
+    "name": "Vehicle",
+    "device": "Wall Connector",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.model_3_status",
+    "name": "Status",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_charge_cable",
+    "name": "Charge cable",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_user_present",
+    "name": "User present",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_front_driver_window",
+    "name": "Front driver window",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_front_passenger_window",
+    "name": "Front passenger window",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_rear_driver_window",
+    "name": "Rear driver window",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_rear_passenger_window",
+    "name": "Rear passenger window",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_front_driver_door",
+    "name": "Front driver door",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_rear_driver_door",
+    "name": "Rear driver door",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_front_passenger_door",
+    "name": "Front passenger door",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "binary_sensor.model_3_rear_passenger_door",
+    "name": "Rear passenger door",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_wake",
+    "name": "Wake",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_flash_lights",
+    "name": "Flash lights",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_honk_horn",
+    "name": "Honk horn",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_keyless_driving",
+    "name": "Keyless driving",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_play_fart",
+    "name": "Play fart",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "button.model_3_homelink",
+    "name": "Homelink",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "climate.model_3_climate",
+    "name": "Climate",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "cover.model_3_windows",
+    "name": "Windows",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "cover.model_3_charge_port_door",
+    "name": "Charge port door",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "cover.model_3_frunk",
+    "name": "Frunk",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "cover.model_3_trunk",
+    "name": "Trunk",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "device_tracker.model_3_location",
+    "name": "Location",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "device_tracker.model_3_route",
+    "name": "Route",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "lock.model_3_lock",
+    "name": "Lock",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "lock.model_3_charge_cable_lock",
+    "name": "Charge cable lock",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "media_player.model_3_media_player",
+    "name": "Media player",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "number.model_3_charge_current",
+    "name": "Charge current",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "number.model_3_charge_limit",
+    "name": "Charge limit",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "select.model_3_seat_heater_front_left",
+    "name": "Seat heater front left",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "select.model_3_seat_heater_front_right",
+    "name": "Seat heater front right",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "select.model_3_steering_wheel_heater",
+    "name": "Steering wheel heater",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charging",
+    "name": "Charging",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_battery_level",
+    "name": "Battery level",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charge_energy_added",
+    "name": "Charge energy added",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charger_power",
+    "name": "Charger power",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charger_voltage",
+    "name": "Charger voltage",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charger_current",
+    "name": "Charger current",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_charge_rate",
+    "name": "Charge rate",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_battery_range",
+    "name": "Battery range",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_inside_temperature",
+    "name": "Inside temperature",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_outside_temperature",
+    "name": "Outside temperature",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_distance_to_arrival",
+    "name": "Distance to arrival",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_time_to_full_charge",
+    "name": "Time to full charge",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "sensor.model_3_time_to_arrival",
+    "name": "Time to arrival",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_sentry_mode",
+    "name": "Sentry mode",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_auto_seat_climate_left",
+    "name": "Auto seat climate left",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_auto_seat_climate_right",
+    "name": "Auto seat climate right",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_auto_steering_wheel_heater",
+    "name": "Auto steering wheel heater",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_defrost",
+    "name": "Defrost",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "switch.model_3_charge",
+    "name": "Charge",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "update.model_3_update",
+    "name": "Update",
+    "device": "Model 3",
+    "area": "Parking"
+  },
+  {
+    "entity_id": "update.tailscale_update",
+    "name": "Update",
+    "device": "Tailscale",
+    "area": null
+  },
+  {
+    "entity_id": "update.get_hacs_update",
+    "name": "Update",
+    "device": "Get HACS",
+    "area": null
+  },
+  {
+    "entity_id": "notify.galaxy_s24_ultra",
+    "name": null,
+    "device": "Galaxy S24 Ultra",
+    "area": null
+  },
+  {
+    "entity_id": "notify.ipad",
+    "name": null,
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "notify.sm_s928b",
+    "name": null,
+    "device": "SM-S928B",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.ikeal_floor_lamp_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.ikeal_floor_lamp_overheated",
+    "name": "Overheated",
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "light.ikeal_floor_lamp",
+    "name": null,
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "select.ikeal_floor_lamp_light_preset",
+    "name": "Light preset",
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.ikeal_floor_lamp_signal_level",
+    "name": "Signal level",
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.ikeal_floor_lamp_smooth_transitions",
+    "name": "Smooth transitions",
+    "device": "Ikeal floor lamp",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "button.hallway_pan_right",
+    "name": "Pan right",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.hallway_pan_left",
+    "name": "Pan left",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.hallway_tilt_up",
+    "name": "Tilt up",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "button.hallway_tilt_down",
+    "name": "Tilt down",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "camera.hallway_live_view",
+    "name": "Live view",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "number.hallway_pan_degrees",
+    "name": "Pan degrees",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "number.hallway_tilt_degrees",
+    "name": "Tilt degrees",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "sensor.hallway_signal_level",
+    "name": "Signal level",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway_baby_cry_detection",
+    "name": "Baby cry detection",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway",
+    "name": null,
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway_led",
+    "name": "LED",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway_motion_detection",
+    "name": "Motion detection",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway_person_detection",
+    "name": "Person detection",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "switch.hallway_tamper_detection",
+    "name": "Tamper detection",
+    "device": "Hallway",
+    "area": "Hallway"
+  },
+  {
+    "entity_id": "update.solis_cloud_control_integration_update",
+    "name": null,
+    "device": "Solis Cloud Control Integration",
+    "area": null
+  },
+  {
+    "entity_id": "datetime.inverter_control_6031042244290069_inverter_time",
+    "name": "Inverter Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot1_charge_current",
+    "name": "Slot1 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot1_discharge_current",
+    "name": "Slot1 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot2_charge_current",
+    "name": "Slot2 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot2_discharge_current",
+    "name": "Slot2 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot3_charge_current",
+    "name": "Slot3 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_slot3_discharge_current",
+    "name": "Slot3 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_force_charge_soc",
+    "name": "Battery Force Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_over_discharge_soc",
+    "name": "Battery Over Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_recovery_soc",
+    "name": "Battery Recovery SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_reserve_soc",
+    "name": "Battery Reserve SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_max_charge_soc",
+    "name": "Battery Max Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_max_charge_current",
+    "name": "Battery Max Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_battery_max_discharge_current",
+    "name": "Battery Max Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_max_output_power",
+    "name": "Max Output Power",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.inverter_control_6031042244290069_max_export_power",
+    "name": "Max Export Power",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "select.inverter_control_6031042244290069_storage_mode",
+    "name": "Storage Mode",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.inverter_control_6031042244290069_inverter_on_off",
+    "name": "Inverter On/Off",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.inverter_control_6031042244290069_allow_export",
+    "name": "Allow Export",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.inverter_control_6031042244290069_battery_reserve",
+    "name": "Battery Reserve",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.inverter_control_6031042244290069_allow_grid_charging",
+    "name": "Allow Grid Charging",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.inverter_control_6031042244290069_time_of_use",
+    "name": "Time of Use",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot1_charge_time",
+    "name": "Slot1 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot1_discharge_time",
+    "name": "Slot1 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot2_charge_time",
+    "name": "Slot2 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot2_discharge_time",
+    "name": "Slot2 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot3_charge_time",
+    "name": "Slot3 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.inverter_control_6031042244290069_slot3_discharge_time",
+    "name": "Slot3 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "update.helios_update",
+    "name": null,
+    "device": "Helios",
+    "area": null
+  },
+  {
+    "entity_id": "update.tesla_style_solar_power_card_update",
+    "name": null,
+    "device": "Tesla style solar power card",
+    "area": null
+  },
+  {
+    "entity_id": "update.mushroom_update",
+    "name": null,
+    "device": "Mushroom",
+    "area": null
+  },
+  {
+    "entity_id": "update.dwains_dashboard_update",
+    "name": null,
+    "device": "Dwains Dashboard",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.e3_vitodens_050_bhc_0822_dhw_gas_consumption_today_cost",
+    "name": "sensor Cost",
+    "device": null,
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.sagemcom_f5685lgb_wan_status",
+    "name": "WAN status",
+    "device": "Sagemcom F5685LGB",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sagemcom_f5685lgb_external_ip",
+    "name": "External IP",
+    "device": "Sagemcom F5685LGB",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sagemcom_f5685lgb_download_speed",
+    "name": "Download speed",
+    "device": "Sagemcom F5685LGB",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sagemcom_f5685lgb_upload_speed",
+    "name": "Upload speed",
+    "device": "Sagemcom F5685LGB",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.front_motion",
+    "name": "Motion",
+    "device": "Front",
+    "area": null
+  },
+  {
+    "entity_id": "switch.pump_2",
+    "name": null,
+    "device": "Pump",
+    "area": null
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_export_calibration",
+    "name": "Export Calibration",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_mppt_multi_peak_scan_interval",
+    "name": "MPPT Multi-peak Scan Interval",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_mppt_multi_peak_scanning",
+    "name": "MPPT Multi-peak Scanning",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "update.music_assistant_update",
+    "name": "Update",
+    "device": "Music Assistant",
+    "area": null
+  },
+  {
+    "entity_id": "update.simple_nas_update",
+    "name": "Update",
+    "device": "Simple NAS",
+    "area": null
+  },
+  {
+    "entity_id": "button.lg_webos_tv_oled55g46ls_favorite_current_song",
+    "name": "Favorite current song",
+    "device": "[LG] webOS TV OLED55G46LS",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.lg_webos_tv_oled55g46ls_2",
+    "name": null,
+    "device": "[LG] webOS TV OLED55G46LS",
+    "area": null
+  },
+  {
+    "entity_id": "button.lg_webos_tv_uq81006lb_favorite_current_song",
+    "name": "Favorite current song",
+    "device": "[LG] webOS TV UQ81006LB",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.lg_webos_tv_uq81006lb",
+    "name": null,
+    "device": "[LG] webOS TV UQ81006LB",
+    "area": null
+  },
+  {
+    "entity_id": "button.jmgo_o2_0111_favorite_current_song",
+    "name": "Favorite current song",
+    "device": "JMGO-O2-0111",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.jmgo_o2_0111",
+    "name": null,
+    "device": "JMGO-O2-0111",
+    "area": null
+  },
+  {
+    "entity_id": "button.mi_tv_stick_favorite_current_song",
+    "name": "Favorite current song",
+    "device": "Mi TV Stick",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.mi_tv_stick_2",
+    "name": null,
+    "device": "Mi TV Stick",
+    "area": null
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot1_charge_current",
+    "name": "Slot1 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot1_discharge_current",
+    "name": "Slot1 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot1_charge_soc",
+    "name": "Slot1 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot1_discharge_soc",
+    "name": "Slot1 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot2_charge_current",
+    "name": "Slot2 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot2_discharge_current",
+    "name": "Slot2 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot2_charge_soc",
+    "name": "Slot2 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot2_discharge_soc",
+    "name": "Slot2 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot3_charge_current",
+    "name": "Slot3 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot3_discharge_current",
+    "name": "Slot3 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot3_charge_soc",
+    "name": "Slot3 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot3_discharge_soc",
+    "name": "Slot3 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot4_charge_current",
+    "name": "Slot4 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot4_discharge_current",
+    "name": "Slot4 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot4_charge_soc",
+    "name": "Slot4 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot4_discharge_soc",
+    "name": "Slot4 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot5_charge_current",
+    "name": "Slot5 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot5_discharge_current",
+    "name": "Slot5 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot5_charge_soc",
+    "name": "Slot5 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot5_discharge_soc",
+    "name": "Slot5 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot6_charge_current",
+    "name": "Slot6 Charge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot6_discharge_current",
+    "name": "Slot6 Discharge Current",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot6_charge_soc",
+    "name": "Slot6 Charge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_slot6_discharge_soc",
+    "name": "Slot6 Discharge SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot1_charge",
+    "name": "Slot1 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot1_discharge",
+    "name": "Slot1 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot2_charge",
+    "name": "Slot2 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot2_discharge",
+    "name": "Slot2 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot3_charge",
+    "name": "Slot3 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot3_discharge",
+    "name": "Slot3 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot4_charge",
+    "name": "Slot4 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot4_discharge",
+    "name": "Slot4 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot5_charge",
+    "name": "Slot5 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot5_discharge",
+    "name": "Slot5 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot6_charge",
+    "name": "Slot6 Charge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_slot6_discharge",
+    "name": "Slot6 Discharge",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot1_charge_time",
+    "name": "Slot1 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot1_discharge_time",
+    "name": "Slot1 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot2_charge_time",
+    "name": "Slot2 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot2_discharge_time",
+    "name": "Slot2 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot3_charge_time",
+    "name": "Slot3 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot3_discharge_time",
+    "name": "Slot3 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot4_charge_time",
+    "name": "Slot4 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot4_discharge_time",
+    "name": "Slot4 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot5_charge_time",
+    "name": "Slot5 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot5_discharge_time",
+    "name": "Slot5 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot6_charge_time",
+    "name": "Slot6 Charge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "text.side_access_inverter_control_6031042244290069_slot6_discharge_time",
+    "name": "Slot6 Discharge Time",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "button.ecodeebot_identify",
+    "name": "Identify",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "select.ecodeebot_clean_mode",
+    "name": "Clean mode",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_battery",
+    "name": "Battery",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_battery_charge_state",
+    "name": "Battery charge state",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_time_to_full_charge",
+    "name": "Time to full charge",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_current_phase",
+    "name": "Current phase",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_operational_state",
+    "name": "Operational state",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ecodeebot_operational_error",
+    "name": "Operational error",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "vacuum.ecodeebot",
+    "name": null,
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_3_energy",
+    "name": "Energy",
+    "device": "Smart Plug 3",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_3_energy_difference",
+    "name": "Energy difference",
+    "device": "Smart Plug 3",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_4_energy",
+    "name": "Energy",
+    "device": "Smart Plug 4",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_4_energy_difference",
+    "name": "Energy difference",
+    "device": "Smart Plug 4",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_1_energy",
+    "name": "Energy",
+    "device": "Smart Plug 1",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_1_energy_difference",
+    "name": "Energy difference",
+    "device": "Smart Plug 1",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_2_energy",
+    "name": "Energy",
+    "device": "Smart Plug 2",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.smart_plug_2_energy_difference",
+    "name": "Energy difference",
+    "device": "Smart Plug 2",
+    "area": null
+  },
+  {
+    "entity_id": "switch.smart_plug_3",
+    "name": null,
+    "device": "Smart Plug 3",
+    "area": null
+  },
+  {
+    "entity_id": "switch.smart_plug_4",
+    "name": null,
+    "device": "Smart Plug 4",
+    "area": null
+  },
+  {
+    "entity_id": "switch.smart_plug_1",
+    "name": null,
+    "device": "Smart Plug 1",
+    "area": null
+  },
+  {
+    "entity_id": "switch.smart_plug_2",
+    "name": null,
+    "device": "Smart Plug 2",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.backup_last_successful_automatic_backup_size",
+    "name": "Last successful automatic backup size",
+    "device": "Backup",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.ecodeebot_battery",
+    "name": "Battery",
+    "device": "ecodeebot",
+    "area": null
+  },
+  {
+    "entity_id": "media_player.lg_webos_tv_oled55g46ls_3",
+    "name": null,
+    "device": "[LG] webOS TV OLED55G46LS",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_floors_descended",
+    "name": "iPad Floors Descended",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_distance",
+    "name": "iPad Distance",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_floors_ascended",
+    "name": "iPad Floors Ascended",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_activity",
+    "name": "iPad Activity",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_steps",
+    "name": "iPad Steps",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_current_pace",
+    "name": "iPad Current Pace",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_current_cadence",
+    "name": "iPad Current Cadence",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_battery_level",
+    "name": "iPad Battery Level",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_battery_state",
+    "name": "iPad Battery State",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_average_active_pace",
+    "name": "iPad Average Active Pace",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.ipad_focus",
+    "name": "iPad Focus",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_app_version",
+    "name": "iPad App Version",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_location_permission",
+    "name": "iPad Location permission",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.ipad_kiosk_mode",
+    "name": "iPad Kiosk Mode",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.ipad_pressure",
+    "name": "iPad Pressure",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.ipad_kiosk_screensaver",
+    "name": "iPad Kiosk Screensaver",
+    "device": "iPad",
+    "area": null
+  },
+  {
+    "entity_id": "camera.front_yard_front_live_view",
+    "name": "Live view",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "sensor.front_yard_front_signal_level",
+    "name": "Signal level",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "switch.front_yard_front",
+    "name": null,
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "switch.front_yard_front_led",
+    "name": "LED",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "switch.front_yard_front_motion_detection",
+    "name": "Motion detection",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "switch.front_yard_front_person_detection",
+    "name": "Person detection",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "switch.front_yard_front_tamper_detection",
+    "name": "Tamper detection",
+    "device": "Front",
+    "area": "Front Yard"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_signal_level",
+    "name": "Signal level",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_led",
+    "name": "LED",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_smart_plug_1",
+    "name": "Smart Plug 1",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_wifi_extender",
+    "name": "WiFi Extender ",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_printer",
+    "name": "Printer",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_projector",
+    "name": "Projector ",
+    "device": "Unnamed P304M",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_smart_plug_1_overheated",
+    "name": "Overheated",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_smart_plug_1_overloaded",
+    "name": "Overloaded",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_smart_plug_1_turn_off_in",
+    "name": "Turn off in",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_smart_plug_1_power_protection",
+    "name": "Power protection",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_current_consumption",
+    "name": "Current consumption",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_voltage",
+    "name": "Voltage",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_smart_plug_1_current",
+    "name": "Current",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_smart_plug_1_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Unnamed P304M Smart Plug 1",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_wifi_extender_overheated",
+    "name": "Overheated",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_wifi_extender_overloaded",
+    "name": "Overloaded",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_wifi_extender_turn_off_in",
+    "name": "Turn off in",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_wifi_extender_power_protection",
+    "name": "Power protection",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_current_consumption",
+    "name": "Current consumption",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_voltage",
+    "name": "Voltage",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_wifi_extender_current",
+    "name": "Current",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_wifi_extender_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Unnamed P304M WiFi Extender ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_printer_overheated",
+    "name": "Overheated",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_printer_overloaded",
+    "name": "Overloaded",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_printer_turn_off_in",
+    "name": "Turn off in",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_printer_power_protection",
+    "name": "Power protection",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_current_consumption",
+    "name": "Current consumption",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_voltage",
+    "name": "Voltage",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_printer_current",
+    "name": "Current",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_printer_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Unnamed P304M Printer",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_projector_overheated",
+    "name": "Overheated",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "binary_sensor.bedroom_unnamed_p304m_projector_overloaded",
+    "name": "Overloaded",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_projector_turn_off_in",
+    "name": "Turn off in",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "number.bedroom_unnamed_p304m_projector_power_protection",
+    "name": "Power protection",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_current_consumption",
+    "name": "Current consumption",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_today_s_consumption",
+    "name": "Today's consumption",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_this_month_s_consumption",
+    "name": "This month's consumption",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_voltage",
+    "name": "Voltage",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.bedroom_unnamed_p304m_projector_current",
+    "name": "Current",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "switch.bedroom_unnamed_p304m_projector_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Unnamed P304M Projector ",
+    "area": "Bedroom"
+  },
+  {
+    "entity_id": "sensor.hood_favorite_short_press",
+    "name": "Favorite short press",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.hood_favorite_long_press",
+    "name": "Favorite long press",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.hood_grease_filter_max_saturation_nearly_reached",
+    "name": "Grease filter max saturation nearly reached",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.hood_grease_filter_max_saturation_reached",
+    "name": "Grease filter max saturation reached",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.kitchen_hood_connectivity",
+    "name": "Connectivity",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "button.kitchen_hood_stop_program",
+    "name": "Stop program",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.kitchen_hood_program_finish_time",
+    "name": "Program finish time",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.kitchen_hood_program_progress",
+    "name": "Program progress",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.kitchen_hood_remote_control",
+    "name": "Remote control",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "binary_sensor.kitchen_hood_remote_start",
+    "name": "Remote start",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "light.kitchen_hood_functional_light",
+    "name": "Functional light",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.kitchen_hood_active_program",
+    "name": "Active program",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.kitchen_hood_selected_program",
+    "name": "Selected program",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "sensor.kitchen_hood_operation_state",
+    "name": "Operation state",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "switch.kitchen_hood_power",
+    "name": "Power",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.kitchen_hood_functional_light_color_temperature",
+    "name": "Functional light color temperature",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_peak_shaving_max_usable_grid_power",
+    "name": "Peak Shaving Max Usable Grid Power",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_peak_shaving_baseline_soc",
+    "name": "Peak Shaving Baseline SOC",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "number.side_access_inverter_control_6031042244290069_grid_peak_shaving_power",
+    "name": "Grid Peak Shaving Power",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "switch.side_access_inverter_control_6031042244290069_grid_peak_shaving",
+    "name": "Grid Peak Shaving",
+    "device": "Inverter Control 6031042244290069",
+    "area": "Side Access"
+  },
+  {
+    "entity_id": "update.xiaomi_home",
+    "name": null,
+    "device": "Xiaomi Home",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sm_s928b_battery_level",
+    "name": "SM-S928B Battery level",
+    "device": "SM-S928B",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sm_s928b_battery_state",
+    "name": "SM-S928B Battery state",
+    "device": "SM-S928B",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.sm_s928b_charger_type",
+    "name": "SM-S928B Charger type",
+    "device": "SM-S928B",
+    "area": null
+  },
+  {
+    "entity_id": "binary_sensor.front_deco_light_cloud_connection",
+    "name": "Cloud connection",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "number.front_deco_light_turn_off_in",
+    "name": "Turn off in",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.front_deco_light_signal_level",
+    "name": "Signal level",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "sensor.front_deco_light_auto_off_at",
+    "name": "Auto-off at",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.front_deco_light",
+    "name": null,
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.front_deco_light_auto_off_enabled",
+    "name": "Auto-off enabled",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.front_deco_light_auto_update_enabled",
+    "name": "Auto-update enabled",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "switch.front_deco_light_led",
+    "name": "LED",
+    "device": "Front Deco Light",
+    "area": null
+  },
+  {
+    "entity_id": "select.kitchen_hood_venting_level",
+    "name": "Venting level",
+    "device": "Hood",
+    "area": "Kitchen"
+  },
+  {
+    "entity_id": "select.kitchen_hood_intensive_level",
+    "name": "Intensive level",
+    "device": "Hood",
+    "area": "Kitchen"
+  }
+]
